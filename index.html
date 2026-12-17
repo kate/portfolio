@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kate Stahnke | Open tools for education</title>
+<meta name="description" content="Kate Stahnke builds open tools and data that let teachers and families check the evidence for themselves. Open Benchmark Lookup, Privacy Punchlist and the work that led to them.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="#main">Kate Stahnke</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#open">Open work</a></li>
+        <li><a href="#next">Next</a></li>
+        <li><a href="#path">Path</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <div class="intro">
+    <h1>Teachers should be free to build their own assessments and bring trustworthy benchmarks with them.</h1>
+    <p>I’m Kate Stahnke, a computer engineer with a law degree. I’ve led product teams since 2009. Now I build open tools and data that let teachers and families check the evidence for themselves.</p>
+    <p class="actions"><a class="button" href="https://kate.github.io/open-benchmark-lookup/">Try Open Benchmark Lookup</a> <a href="https://github.com/kate/open-benchmark-lookup">See the code and data</a></p>
+  </div>
+
+  <section id="open">
+    <h2>Open work</h2>
+    <p class="note">Independent, self-directed projects since March 2025.</p>
+
+    <article class="job">
+      <div class="when">Working prototype</div>
+      <div>
+        <h3>Open Benchmark Lookup</h3>
+        <p class="role">Public grade 4 math benchmarks, with rules for when a comparison is valid</p>
+        <p>Ask it two questions. What does 34 out of 54 mean on the spring 2025 Massachusetts fourth-grade math test? It gives a scaled score of 501, Meeting Expectations, and cites the official table. Can I convert 18 out of 25 on my own fractions quiz to that scale? It says no, and explains what evidence is missing.</p>
+        <figure>
+          <img src="images/open-benchmark-lookup-refusal.jpg" width="1600" height="1382" alt="Open Benchmark Lookup refusing to convert a classroom quiz score of 18 out of 25 to the Massachusetts state scale. It explains why, what evidence would allow the comparison, and what a teacher can say instead.">
+          <figcaption>The lookup declines a comparison that no study supports, then tells the teacher what she can say instead.</figcaption>
+        </figure>
+        <ul>
+          <li><strong>Open:</strong> no login. The data downloads as JSON or CSV, and the code has an Apache 2.0 license.</li>
+          <li><strong>Checked:</strong> two independent extractions agreed on all 110 Massachusetts rows, and 64 automated checks run on every release.</li>
+          <li><strong>Honest about errors:</strong> a draft said 28 points converts to 500. The state workbook says 492, which is a lower achievement level. The fix is written up in the methods.</li>
+          <li><strong>Not yet:</strong> there are no confirmed classroom users. The next test is whether a teacher and an independent developer can each use the same data in their own tools.</li>
+        </ul>
+        <p class="links"><a href="https://kate.github.io/open-benchmark-lookup/">Live lookup</a> <a href="https://github.com/kate/open-benchmark-lookup">Code and data</a> <a href="https://github.com/kate/open-benchmark-lookup/blob/main/METHODS.md">Methods</a></p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">Live</div>
+      <div>
+        <h3>Privacy Punchlist</h3>
+        <p class="role">Student-privacy law as a list of what to do</p>
+        <p>Teachers can now build their own software with AI, and student-privacy law can apply to it. This free tool finds the federal and New York laws that apply to a school, or to an app someone is building, and lists what they require. I led a workshop on the same subject for New York independent school educators in October 2026.</p>
+        <p class="links"><a href="https://privacy.intotheloop.ai/punchlist/">Open Privacy Punchlist</a></p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">Active</div>
+      <div>
+        <h3>Math Proficiency Project</h3>
+        <p class="role">Separate, larger research on state math standards</p>
+        <p>I built a system to extract evidence on state math standards from roughly 590 official documents. One AI model extracts each record, a second model checks it against its source, and I spot-check the results. It has accepted 4,097 records across all 50 states and D.C. In a calibration exercise, the second model agreed with human review on 91 of 96 checks.</p>
+        <p>This dataset is private for now. None of its rows are in the public lookup.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="next">
+    <h2>What I want to build next</h2>
+    <p>A teacher can use AI to build a quiz around exactly what she taught last week. But what could she include that would give her a point of comparison beyond her classroom?</p>
+    <p>I want teachers to have that choice without buying a particular test. The next step is free, open datasets that connect released questions to scoring guides and published results, starting with fourth-grade math. Teachers would help choose the evidence to include. Schools would keep their students’ work.</p>
+    <p>Over time, educators could decide together which new questions deserve to be studied. That would give teachers a say in what gets measured, whose experience counts as a reference, and how the evidence is used.</p>
+  </section>
+
+  <section id="path">
+    <h2>The path here</h2>
+    <p class="note">Employment and consulting, oldest first.</p>
+
+    <article class="job">
+      <div class="when">First job</div>
+      <div>
+        <h3>ChildU</h3>
+        <p class="role">The Learning Odyssey, an online school curriculum</p>
+        <p>In my first job after engineering school, we were putting a school curriculum on the internet. When new children’s privacy rules took effect in April 2000, we had to rebuild. I think about that now that teachers can build their own software.</p>
+        <p class="links"><a href="https://web.archive.org/web/20000815063604/http://www.childu.com/">ChildU in the Internet Archive</a></p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">2008–2014</div>
+      <div>
+        <h3>Causecast</h3>
+        <p class="role">Project Manager to VP Product</p>
+        <p>Causecast made a platform for workplace giving and volunteering. I joined as an early hire and built an in-house team of 25 across engineering, design, content and project management.</p>
+        <h4>All for Good and AARP’s Create the Good</h4>
+        <p>I led product for Create the Good, AARP’s volunteering site. I worked with AARP to connect its volunteer listings API to <a href="https://developers.googleblog.com/en/enabling-public-service-all-for-good-and-google-app-engine/">All for Good</a>, a Google-led project that gathered volunteer listings from many organizations and opened them to anyone through a public API.</p>
+        <p>We had too few opportunities and incomplete listings. Managing volunteers took staff time, and many nonprofits wanted donors more. I showed them what volunteers saw and how volunteers could become donors. <strong>I learned to ask what people get back for keeping shared data useful.</strong></p>
+        <h4>Girls + STEM</h4>
+        <p>I created and led this initiative, which was recognized by the Obama White House and led to an invitation to the Equal Futures Partnership.</p>
+        <figure class="narrow">
+          <img loading="lazy" src="images/equal-futures.jpg" width="632" height="560" alt="Officials seated at a conference table below a screen that reads Equal Futures Partnership.">
+          <figcaption>Equal Futures Partnership event at the World Bank.</figcaption>
+        </figure>
+        <h4>Workplace giving</h4>
+        <p>Neiman Marcus, an enterprise client, increased employee participation by 137%, raised about $2 million, and coordinated more than 1,200 volunteer hours across 557 nonprofits.</p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">2014–2018</div>
+      <div>
+        <h3>America’s Promise Alliance and AARP</h3>
+        <p class="role">Consultant: product, content strategy, and UX</p>
+        <p>For America’s Promise, I redesigned the digital presence of GradNation, a campaign to raise the nation’s high school graduation rate. The design connected state-level graduation data to the campaign’s impact.</p>
+        <figure>
+          <img loading="lazy" src="images/gradnation.jpg" width="1440" height="900" alt="GradNation home page design with the campaign goal, the national graduation rate and a map of rates by state.">
+          <figcaption>GradNation campaign home page design.</figcaption>
+        </figure>
+        <p>For AARP, I created Do-It-Yourself Volunteering, which gave nonprofits tools to write and publish their own project guides. An API made the projects and volunteer opportunities available to third parties.</p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">2018–2022</div>
+      <div>
+        <h3>Sensei and WONGDOODY</h3>
+        <p class="role">Sr. Product Manager, then Director of Product</p>
+        <p>At Sensei, a wellness startup, I was the first product management hire and worked to health-privacy (HIPAA) standards. At WONGDOODY, I led The Sounding Board, a platform for online research communities. I worked with privacy, security, and legal teams to meet the rules for a global user base.</p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">2022–2025</div>
+      <div>
+        <h3>Forks Over Knives</h3>
+        <p class="role">VP Product &amp; Technology</p>
+        <p>I led product, technology, and P&amp;L for a meal planner, a recipe platform, and an online cooking course. We reversed a years-long decline in product revenue and membership, and cut the cost of product operations by 40%.</p>
+        <figure>
+          <img loading="lazy" src="images/forks-meal-planner.webp" width="2200" height="1351" alt="Four phone screens from the Forks Meal Planner: a weekly plan, a grocery list, weekend prep steps and a Pad Thai recipe.">
+          <figcaption>Forks Meal Planner: weekly plans, grocery list, weekend prep and recipes.</figcaption>
+        </figure>
+      </div>
+    </article>
+  </section>
+
+  <section id="writing">
+    <h2>Writing</h2>
+    <p>I write <a href="https://intotheloopai.substack.com/">Into the Loop</a>, a publication on AI, privacy, and trust in education.</p>
+    <ul class="posts">
+      <li>
+        <h3><a href="https://intotheloopai.substack.com/p/first-do-no-harm">First Do No Harm: A New Approach for Evaluating Classroom Technology</a></h3>
+        <p>From teachers’ unions to the Pope, people want proof that tech isn’t harmful to students before kids get access.</p>
+        <p class="note">Into the Loop, June 2026</p>
+      </li>
+      <li>
+        <h3><a href="https://intotheloopai.substack.com/p/before-you-vibe-code-a-student-privacy">Before You Vibe-Code: A Student-Privacy Primer for K-12 AI Adoption</a></h3>
+        <p>On the privacy and data architecture a school needs before it builds its own AI tools.</p>
+        <p class="note">Into the Loop, May 2026</p>
+      </li>
+      <li>
+        <h3>Short Loops and Big Goals</h3>
+        <p>“My AI work ran for weeks. I trusted five controls - not the agent.”</p>
+        <p class="note">LinkedIn, July 2026</p>
+      </li>
+      <li>
+        <h3>Worksheets Just Want to be Loved</h3>
+        <p>“My kids have incredible teachers who are always looking for the best materials to engage their students. So it’s vital that we keep experimenting and looking for ways to overcome these practical hurdles.”</p>
+        <p class="note">LinkedIn, March 2026</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I’m an independent builder of open tools for K–12 educators and families.</p>
+    <ul>
+      <li>Bachelor of Science in Computer Engineering, University of Central Florida.</li>
+      <li>Juris Doctor, Brooklyn Law School. Member of the California State Bar.</li>
+      <li>Board member, Woodland Hill Montessori School, since September 2025.</li>
+    </ul>
+    <p>I built the public lookup with AI coding assistance. I set the rules, directed the implementation, and made the release decisions.</p>
+    <p class="links"><a href="https://www.linkedin.com/in/katestahnke">LinkedIn</a> <a href="https://github.com/kate">GitHub</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Product names, logos and designs belong to their owners and appear here to show my work.</div>
+</footer>
+</body>
+</html>

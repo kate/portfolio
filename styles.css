@@ -1,0 +1,77 @@
+/*
+  Audience: readers who open a link to see what I built and how I know it works.
+  Purpose:  try the lookup, then see why this work follows from my career.
+  Tone:     editorial. Off-white, ink and deep green come from my Into the Loop publication.
+  Fonts:    Georgia for headings (matches Into the Loop), system sans for body. No outside
+            font service, scripts or trackers, which fits a portfolio about privacy.
+*/
+:root {
+  --ink: #1d2521;
+  --muted: #55605a;
+  --green: #2f4a3a;
+  --paper: #fafaf7;
+  --line: #d5dad3;
+  --display: Georgia, "Times New Roman", serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); }
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.2; margin: 0; text-wrap: balance; }
+p { margin: 0 0 1rem; max-width: 42rem; }
+a { color: var(--green); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.skip { position: absolute; left: -999rem; }
+.skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .75rem 1rem; z-index: 1; }
+
+.top { border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; flex-wrap: wrap; gap: .25rem 2rem; align-items: center; justify-content: space-between; padding-block: .75rem; }
+.name { font-family: var(--display); font-size: 1.25rem; color: var(--ink); text-decoration: none; padding: .5rem 0; }
+.top ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; list-style: none; margin: 0; padding: 0; }
+.top li a { display: inline-block; padding: .6rem 0; text-decoration: none; }
+.top li a:hover { text-decoration: underline; }
+
+.intro { padding-block: 5rem 4rem; }
+.intro h1 { font-size: clamp(2.1rem, 4.8vw, 3.25rem); max-width: 19em; margin-bottom: 1.75rem; }
+.intro p { font-size: 1.1875rem; }
+
+section > h2 { font-size: 2rem; padding-top: 3rem; border-top: 3px solid var(--green); margin-bottom: 1rem; }
+section { padding-bottom: 4rem; }
+.note { color: var(--muted); }
+
+.job { display: grid; grid-template-columns: 9rem minmax(0, 1fr); column-gap: 2rem; padding-block: 2.5rem; border-top: 1px solid var(--line); }
+.note + .job { margin-top: 2rem; }
+.when { color: var(--muted); padding-top: .25rem; font-variant-numeric: tabular-nums; }
+.job h3 { font-size: 1.625rem; }
+.role { color: var(--muted); margin: .25rem 0 1.25rem; }
+.job h4 { font: 600 1.0625rem/1.4 var(--body); margin: 1.75rem 0 .35rem; }
+.job ul { margin: 0 0 1rem; padding-left: 1.2rem; max-width: 42rem; }
+.job li { margin-bottom: .5rem; }
+figure { margin: 1.75rem 0; }
+figcaption { color: var(--muted); font-size: .9375rem; margin-top: .6rem; }
+.narrow { max-width: 34rem; }
+.slim { max-width: 22rem; }
+
+#about ul { padding-left: 1.2rem; max-width: 42rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: 2rem; }
+.button { background: var(--green); color: #fff; padding: .8rem 1.25rem; text-decoration: none; }
+.button:hover { background: var(--ink); }
+.links a { display: inline-block; margin-right: 1.5rem; padding: .25rem 0; }
+
+.posts { list-style: none; margin: 1.5rem 0 0; padding: 0; }
+.posts li { border-top: 1px solid var(--line); padding: 1.5rem 0; }
+.posts h3 { font-size: 1.3125rem; margin-bottom: .35rem; }
+.posts p { margin-bottom: .25rem; }
+
+footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; color: var(--muted); font-size: .9375rem; }
+
+@media (max-width: 44rem) {
+  .intro { padding-block: 3rem 2.5rem; }
+  .top ul { gap: 0 1rem; }
+  .top li a { font-size: .96875rem; }
+  .job { grid-template-columns: minmax(0, 1fr); row-gap: .35rem; }
+}
