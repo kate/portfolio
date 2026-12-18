@@ -55,6 +55,10 @@ figure { margin: 1.75rem 0; }
 figcaption { color: var(--muted); font-size: .9375rem; margin-top: .6rem; }
 .narrow { max-width: 34rem; }
 .slim { max-width: 22rem; }
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; align-items: start; margin: 1.75rem 0; }
+.gallery figure { margin: 0; }
+.pair { max-width: 26rem; gap: .75rem; }
+.pair figcaption { grid-column: 1 / -1; margin-top: 0; }
 
 #about ul { padding-left: 1.2rem; max-width: 42rem; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: 2rem; }
@@ -70,6 +74,7 @@ figcaption { color: var(--muted); font-size: .9375rem; margin-top: .6rem; }
 footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; color: var(--muted); font-size: .9375rem; }
 
 @media (max-width: 44rem) {
+  .gallery:not(.pair) { grid-template-columns: 1fr; }
   .intro { padding-block: 3rem 2.5rem; }
   .top ul { gap: 0 1rem; }
   .top li a { font-size: .96875rem; }
